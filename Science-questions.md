@@ -9,7 +9,7 @@ Drive a stochastic (ensemble) event to reveal true FF uncertainty and understand
 2. Model Parameters - Vary model parameters
 3. Initial Conditions - Develop many model Initial Conditions that are internally consistent for each model structure
 
-# What does the Bureau currently do and what are the problems?
+# Current Bureau status and problems
 * Stochastic simulations of historical events with randomly perturbed initial conditions (ICs) and thousands of precipitation input scenarios from defined precipitation frequency curves using one model and model parameter set. 
 * Current FF estimates may be overconfident or, alternatively, require more calibration and parameter development than is necessary for some studies. 
 
