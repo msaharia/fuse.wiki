@@ -4,7 +4,7 @@ Flood frequency estimates maybe more uncertain than appreciated.
 # Target
 Drive a stochastic (ensemble) event to reveal true FF uncertainty and understanding sensitivities across case study basins in the Western US
 
-# 3 Modeling components to be explored
+# Three modeling components to be explored
 1. Hydrologic Model Structure - Expanding from one model to multi model ensemble
 2. Model Parameters - Vary model parameters
 3. Initial Conditions - Develop many model Initial Conditions that are internally consistent for each model structure
