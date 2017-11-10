@@ -34,5 +34,5 @@ Drive a stochastic (ensemble) event to reveal true FF uncertainty and understand
 5. DELSA
 
 ## Year 2 and 3
-* apply the end-to-end FF and DELSA systems to the remaining basins
+* Apply the end-to-end FF and DELSA systems to the remaining basins
 
