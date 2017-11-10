@@ -25,3 +25,14 @@ Drive a stochastic (ensemble) event to reveal true FF uncertainty and understand
 ## Sensitivity analysis framework
 * DELSA etc.
 
+# Project Trajectory
+## Year 1: End-to-end system in the prototype basin
+1. Multi-model ensemble and MOCOM calibrations for the pilot basin.
+2. ICs generated quickly using the Newman dataset to drive each model and parameter set in a 30+ year continuous simulation. 
+3. Event based simulations in the historical simulation period
+4. Multiple calibrated model parameters for each model ensemble member via MOCOM
+5. DELSA
+
+## Year 2 and 3
+* apply the end-to-end FF and DELSA systems to the remaining basins
+
