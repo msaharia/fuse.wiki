@@ -12,3 +12,15 @@ Drive a stochastic (ensemble) event to reveal true FF uncertainty and understand
 # What does the Bureau currently do and what are the problems?
 * Stochastic simulations of historical events with randomly perturbed initial conditions (ICs) and thousands of precipitation input scenarios from defined precipitation frequency curves using one model and model parameter set. 
 * Current FF estimates may be overconfident or, alternatively, require more calibration and parameter development than is necessary for some studies. 
+
+# What will this project use?
+## Model
+* **Framework for Understanding Structural Errors (FUSE)** that allows users to systematically change hydrologic model components (structures) to create a rigorous multi-model ensemble. 
+* FUSE uses a common numerical solver across all model structures, so that changes in hydrologic model simulations are due to only the changes in model structure.  
+## Dataset
+* Newman (2015) hydromet dataset with 100 realizations
+## Calibration techniques
+* Multi-Objective COMplex evolution, MOCOM method etc.
+## Sensitivity analysis framework
+* DELSA etc.
+
