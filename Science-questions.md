@@ -17,6 +17,7 @@ Drive a stochastic (ensemble) event to reveal true FF uncertainty and understand
 ## Model
 * **Framework for Understanding Structural Errors (FUSE)** that allows users to systematically change hydrologic model components (structures) to create a rigorous multi-model ensemble. 
 * FUSE uses a common numerical solver across all model structures, so that changes in hydrologic model simulations are due to only the changes in model structure.  
+* FUSE will mimic operational models such as HEC-HMS
 ## Dataset
 * Newman (2015) hydromet dataset with 100 realizations
 ## Calibration techniques
