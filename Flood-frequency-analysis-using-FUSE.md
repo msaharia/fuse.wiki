@@ -1,4 +1,6 @@
-Flood frequency analysis using FUSE
+# Task List
+- [ ] Generate mapping file for grid2poly
+- [ ] Generate forcing data for FUSE from Newman dataset
 
 # Compile FUSE
 * Follow this: https://github.com/naddor/fuse/blob/develop/readme.md
